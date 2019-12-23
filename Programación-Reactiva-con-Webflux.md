@@ -11,3 +11,12 @@ Programación reactiva es una pieza en el rompecabezas. Usar librerías reactiva
 
 
 ## Manifiesto Reactivo
+El manifiesto reactivo establece un conjunto de patrones que deben cumplir las aplicaciones para ser consideradas reactivas:
+
+- Responsivos: El sistema responde a tiempo en la medida de lo posible
+- Resilientes: El sistema sigue respondiendo correctamente después de un fallo
+- Elásticos: El sistema se maniente responsivo independiente de la carga incrementando o reduciendo recursos
+- Orientado a mensajes: Se basan en el intercambio de mensajes asíncronos
+
+
+[Manifesto Reactivo](https://www.reactivemanifesto.org/es)
