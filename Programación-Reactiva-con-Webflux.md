@@ -18,6 +18,6 @@ El manifiesto reactivo establece un conjunto de patrones que deben cumplir las a
 - Elásticos: El sistema se maniente responsivo independiente de la carga incrementando o reduciendo recursos
 - Orientado a mensajes: Se basan en el intercambio de mensajes asíncronos
 
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi5r9nSxszmAhVCi1kKHc0uBxUQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.reactivemanifesto.org%2Fes&psig=AOvVaw31y_r9AeS3cNEzKidBK_yh&ust=1577217353344146)
+![reactive manifesto](https://i0.wp.com/blog.knoldus.com/wp-content/uploads/2019/03/reactive-traits.png?fit=788%2C287&ssl=1)
 
 [Manifesto Reactivo](https://www.reactivemanifesto.org/es)
