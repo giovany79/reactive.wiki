@@ -10,6 +10,8 @@ Programación reactiva es una pieza en el rompecabezas. Usar librerías reactiva
 
 La programación reactiva está basada en la programación funcional ya que implementa el API Stream reactivo.
 
+Depende de la libreria reactiva la cual es soportada a partir del JDK 9
+
 ## Manifiesto Reactivo
 El manifiesto reactivo establece un conjunto de patrones que deben cumplir las aplicaciones para ser consideradas reactivas:
 
@@ -23,3 +25,11 @@ El manifiesto reactivo establece un conjunto de patrones que deben cumplir las a
 ![reactive manifesto](https://i0.wp.com/blog.knoldus.com/wp-content/uploads/2019/03/reactive-traits.png?fit=788%2C287&ssl=1)
 
 [Manifesto Reactivo](https://www.reactivemanifesto.org/es)
+
+
+## Librerías Reactivas
+
+- JavaRx
+- Akka
+- Vert.x
+- Reactor
